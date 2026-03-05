@@ -56,8 +56,6 @@ def reformat_fasta(filepath, file_extension, line_width=80):
     return new_name
 
 def main():
-    print('Functioning')
-    print(len(sys.argv))
 
     if len(sys.argv) != 2:
         print("Error: reverse.py takes 1 argument")
